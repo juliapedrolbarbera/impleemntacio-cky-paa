@@ -1,0 +1,28 @@
+Gramàtica:
+3
+S -> aKb
+K -> aKb
+K -> c
+
+Paraules: 
+acb
+aacbb
+aaacbbb
+aaaacbbbb
+aaaaacbbbbb
+aaaaaacbbbbbb
+aaaaaaacbbbbbbb
+aaaaaaaacbbbbbbbb
+aaaaaaaaacbbbbbbbbb
+aaaaaaaaaacbbbbbbbbbb
+
+E
+c
+ac
+aa
+acbb
+aacbbb
+ccccab
+acccccb
+ccccac
+acbacb

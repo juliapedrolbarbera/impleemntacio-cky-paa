@@ -1,0 +1,30 @@
+Gramàtica:
+4
+S -> aSbb
+S -> aSb
+S -> aS
+S -> E
+
+Paraules:
+E
+a
+ab
+abb
+aab
+aabb
+aaabbb
+aaaabb
+aaaaab
+aaaabbbb
+
+
+b
+bb
+aaabbbbbbbb
+abbb
+aabbbbb
+aaaaabbbbbbbbbbbbb
+aabbbbbbbbbbbb
+abababbbbbbbbb
+aaabbabbbbbbbb
+aabbbbbbb

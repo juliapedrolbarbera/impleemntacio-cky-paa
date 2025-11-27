@@ -1,0 +1,83 @@
+Gramàtica:
+8
+S -> AB [ 0.9 ]
+S -> BC [ 0.1 ]
+A -> BA [ 0.5 ] 
+A -> a [ 0.5 ]
+B-> CC [ 0.7 ] 
+B -> b [ 0.3 ]
+C -> AB [ 0.6 ] 
+C ->a [ 0.4 ]
+
+Paraules:
+ab
+bab
+aabab
+aaaaab
+abbaba
+bababa
+aaa
+bbaaa
+E
+a
+b
+ac
+bbb
+abb
+baa
+abba
+
+Gramàtica:
+7
+S -> AB        [ 0.4 ]  
+S -> a       [ 0.3 ]  
+S  -> E        [ 0.3 ]
+
+A  -> b       [ 0.5 ]  
+A  -> BC        [ 0.5 ]
+
+B  -> c     [ 1.0 ]
+
+C  -> d       [ 1.0 ]
+
+Paraules:
+E
+a
+b
+c
+d
+bc
+bd
+bcd
+abcd
+aabcd
+
+Gramàtica:
+12
+S -> AB [ 0.5 ]  
+S -> CD [ 0.5 ]
+
+A -> x  [ 1.0 ]
+
+B -> EF  [ 0.6 ]
+B -> y   [ 0.4 ]
+
+C -> GH  [ 0.7 ]
+C -> z   [ 0.3 ]
+
+D -> w   [ 1.0 ]
+
+E -> x   [ 1.0 ]
+F -> y   [ 1.0 ]
+
+G -> z   [ 1.0 ]
+H -> w   [ 1.0 ]
+
+Paraules:
+xy
+xy
+xyw
+zw
+xyzw
+xyy
+zww

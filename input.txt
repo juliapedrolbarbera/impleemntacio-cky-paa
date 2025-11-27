@@ -1,0 +1,97 @@
+Gramàtica:
+10
+S -> a 
+S -> XA
+S -> AX
+S -> b
+A -> RB
+B -> AX 
+B -> b
+B -> a
+X -> a
+R -> XB
+
+Paraules:
+a
+ab
+aaa
+
+Gramàtica:
+1
+S -> E
+
+Paraules:
+E
+
+Gramàtica:
+7
+S -> ASB
+S -> aSB
+S -> a
+S -> E
+B -> SbS
+B -> A
+B -> bb
+
+Paraules:
+a
+aba
+
+
+
+Gramàtica:
+4
+S -> AB
+A -> a
+B -> b
+S -> b
+
+Paraules:
+E
+ab
+b
+a
+
+Gramàtica:
+4
+S -> BB
+B -> CD
+C -> c
+D -> d
+
+Paraules:
+c
+cd
+cdc
+cdcd
+dcdc
+cdcdc
+
+Gramàtica:
+8
+S -> AB
+S -> BC
+A -> BA
+A -> a
+B -> CC
+B -> b
+C -> AB
+C -> a
+
+
+Paraules:
+a
+ab
+ba
+bab
+aaa
+bbaaa
+
+ac
+bbb
+abba
+bbba
+abc
+E
+
+

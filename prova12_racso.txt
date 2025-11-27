@@ -1,0 +1,44 @@
+Gramàtica:
+17
+S -> H 
+S -> F
+S -> Z
+H -> XC
+F -> AY
+Z -> aZc
+Z -> B
+A -> Aa
+A -> E
+B -> Bb
+B -> E
+C -> Cc
+C -> E
+X -> aXb
+X -> E
+Y -> bYc
+Y -> E
+
+
+Paraules:
+E
+abc
+aaabbb
+bbbccc
+aabbcc
+aabbbcc
+abccc
+aaabc
+aabbbbbcc
+abbbbc
+
+
+abb
+acc
+bcc
+aab
+abb
+accc
+abbccc
+aaabbcccc
+abbccc
+aaab
